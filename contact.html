@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Hidir Iddi Adam</title>
+  <meta name="description" content="Contact Hidir Iddi Adam by email or send a short message through the contact form.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">H</span>
+        Hidir Iddi Adam
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <nav id="nav-menu" class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="page-head">
+      <p class="label">Contact</p>
+      <h1>Say hello</h1>
+      <p class="page-text">Have a question, some feedback, or just want to say hi? Send a short message below, or use the email or GitHub link.</p>
+    </section>
+
+    <div class="contact-grid">
+      <section class="contact-details" aria-labelledby="details-title">
+        <h2 id="details-title">Reach me directly</h2>
+        <p class="email-label">Email</p>
+        <a class="email-link" href="mailto:adamhidiriddi@gmail.com">adamhidiriddi@gmail.com</a>
+        <button id="copy-email" class="copy-button" type="button">Copy email</button>
+        <ul class="details-list">
+          <li>
+            <span>GitHub</span>
+            <a href="https://github.com/Hidir-web">github.com/Hidir-web</a>
+          </li>
+          <li>
+            <span>School</span>
+            KNUST, Ghana
+          </li>
+        </ul>
+      </section>
+
+      <section class="contact-form" aria-labelledby="form-title">
+        <h2 id="form-title">Send a message</h2>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here (at least 10 characters)" minlength="10" required></textarea>
+          </div>
+          <button class="button" type="submit">Send message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Hidir Iddi Adam &middot; Built with HTML, CSS and JavaScript</p>
+    <p><a href="https://github.com/Hidir-web">GitHub</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hidir Iddi Adam | Student Portfolio</title>
+  <meta name="description" content="Personal portfolio of Hidir Iddi Adam, a web development learner at KNUST building small projects with HTML, CSS and JavaScript.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">H</span>
+        Hidir Iddi Adam
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <nav id="nav-menu" class="nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="label">Web development learner &middot; KNUST</p>
+        <h1>Hidir Iddi <span>Adam</span></h1>
+        <p class="hero-text">I'm learning web development by building small, useful pages with HTML, CSS and JavaScript.</p>
+        <div class="hero-buttons">
+          <a class="button" href="#projects">See my work</a>
+          <a class="button button-line" href="contact.html">Say hello</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="images/portrait.webp" width="720" height="900" alt="Portrait of Hidir Iddi Adam in a striped T-shirt in front of a yellow wall">
+    </section>
+
+    <section class="section" aria-labelledby="about-title">
+      <div class="section-head">
+        <span class="section-number" aria-hidden="true">01</span>
+        <h2 id="about-title">About me</h2>
+      </div>
+      <div class="about">
+        <p>Hi, I'm Hidir. I study at KNUST in Ghana and I'm learning HTML, CSS and JavaScript. I like turning what I learn into small pages that actually work.</p>
+        <p>Each new topic gives me something to build, and this page is where I collect those projects as I go.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-title">
+      <div class="section-head">
+        <span class="section-number" aria-hidden="true">02</span>
+        <h2 id="skills-title">Skills I'm practising</h2>
+      </div>
+      <ul class="skills">
+        <li><span>01</span>HTML5</li>
+        <li><span>02</span>CSS3</li>
+        <li><span>03</span>Flexbox &amp; Grid</li>
+        <li><span>04</span>Responsive design</li>
+        <li><span>05</span>JavaScript basics</li>
+        <li><span>06</span>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-head">
+        <span class="section-number" aria-hidden="true">03</span>
+        <h2 id="projects-title">Practice projects</h2>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <img src="images/project-campus.webp" width="1200" height="1200" alt="Preview board for the Campus Landing Page project, showing the page on a laptop and a phone with a Join the Club button">
+          <div class="project-info">
+            <span class="tag">HTML &amp; CSS</span>
+            <h3>Campus Landing Page</h3>
+            <p>A responsive landing page for a campus club, with a hero section, an about block and a sign-up button.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="images/project-timer.webp" width="1200" height="1200" alt="Preview board for the Study Timer project, showing a 25:00 countdown ring with Start, Pause and Reset buttons">
+          <div class="project-info">
+            <span class="tag">JavaScript</span>
+            <h3>Study Timer</h3>
+            <p>A countdown timer for focused study blocks, with start, pause and reset buttons.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="images/project-quiz.webp" width="1200" height="1200" alt="Preview board for the Flashcard Quiz project, showing a question card with Reveal Answer buttons and a score of 2 out of 3">
+          <div class="project-info">
+            <span class="tag">JavaScript</span>
+            <h3>Flashcard Quiz</h3>
+            <p>A mini quiz that shows one flashcard at a time, reveals the answer and keeps score.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-band" aria-labelledby="band-title">
+      <div>
+        <h2 id="band-title">Say hello</h2>
+        <p>Have a question or some feedback? Send me a short message and I'll get back to you.</p>
+      </div>
+      <a class="button button-dark" href="contact.html">Contact me</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Hidir Iddi Adam &middot; Built with HTML, CSS and JavaScript</p>
+    <p><a href="https://github.com/Hidir-web">GitHub</a></p>
+  </footer>
+</body>
+</html>
